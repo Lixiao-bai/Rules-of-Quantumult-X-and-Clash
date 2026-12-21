@@ -1,0 +1,56 @@
+# AcademicCN · 农科院文献资源 · 国内平台和国内镜像
+# https://www.nais.net.cn/publish/default/wlsjk1/
+# Quantumult X 远程分流规则，默认使用当前网络直接访问。
+# 同一域名下的多个数据库共用一条规则。按访问平台归类，外文库的国内镜像也列在本文件。
+
+# 国家农业图书馆、数字农科院文献中心、机构知识仓储、国家科技图书文献中心
+host-suffix, nais.net.cn, direct
+host, www.nais.cn, direct
+host-suffix, i.caas.cn, direct
+host-suffix, agriir.cn, direct
+host-suffix, nstl.gov.cn, direct
+
+# 农业学术搜索、电子期刊导航、核心期刊查询、学位论文、联合目录
+host, aii-primo.hosted.exlibrisgroup.com.cn, direct
+host, sfx-86aii.hosted.exlibrisgroup.com.cn, direct
+host, sfx-86ali.hosted.exlibrisgroup.com.cn, direct
+host, paper.facisp.cn, direct
+host, rc.facisp.cn, direct
+host, union.csdl.ac.cn, direct
+
+# 图书馆首页数据库导航（端口 8331）和万方国家标准全文库（端口 8088）
+# 两个入口均使用 IP 地址。每条规则只匹配单个 IP，覆盖该地址的所有端口。
+ip-cidr, 111.203.20.198/32, direct
+ip-cidr, 111.203.20.242/32, direct
+
+# 知网全文、院内镜像、经济社会大数据，万方论文与专利，维普，台湾学术期刊
+host-suffix, cnki.net, direct
+host-suffix, cnki.com.cn, direct
+host, cnki.caas.cn, direct
+host-suffix, wanfangdata.com.cn, direct
+host-suffix, cqvip.com, direct
+host-suffix, twscholar.com, direct
+
+# 中科院学位论文、中国科学文献服务系统、ProQuest 学位论文国内站
+host-suffix, sciencechina.cn, direct
+host-suffix, pqdtcn.com, direct
+
+# 知领智库、政策、统计和全球科研项目，国研网，国家基因库，布瑞克，智汇三农
+host-suffix, ckcest.cn, direct
+host-suffix, drcnet.com.cn, direct
+host, db.cngb.org, direct
+host-suffix, agdata.cn, direct
+host-suffix, pwsannong.com, direct
+
+# 农业期刊集成、联盟检索、农业知识服务、专题资源、国家农业科学数据中心
+host-suffix, agrijournal.com.cn, direct
+host-suffix, agrisearch.cn, direct
+host-suffix, agriknow.cn, direct
+host, caas.yitlink.com, direct
+host-suffix, agridata.cn, direct
+
+# 易阅通、爱学术、Britannica Academic 国内入口、NoteExpress
+host-suffix, cnpereading.com, direct
+host-suffix, iresearchbook.cn, direct
+host, academic.eb.cnpeak.com, direct
+host-suffix, inoteexpress.com, direct
