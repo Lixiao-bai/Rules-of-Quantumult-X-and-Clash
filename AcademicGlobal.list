@@ -1,0 +1,158 @@
+# AcademicGlobal · 农科院文献资源 · 国外及国际平台
+# https://www.nais.net.cn/publish/default/wlsjk1/
+# Quantumult X 远程分流规则，默认使用当前网络直接访问。
+# 同一平台的期刊、电子书、数据库和子站共用规则。国内镜像见 AcademicCN.list。
+
+# IEEE Xplore、IET、ASABE、ACM Digital Library
+host-suffix, ieee.org, direct
+host, digital-library.theiet.org, direct
+host-suffix, asabe.org, direct
+host, dl.acm.org, direct
+host, delivery.acm.org, direct
+
+# Elsevier · ScienceDirect、回溯库、参考书、丛书、Cell Press、Scopus、Ei Compendex
+# 包括机构识别、登录、文章跳转、附图与 PDF 下载
+host-suffix, sciencedirect.com, direct
+host-suffix, sciencedirectassets.com, direct
+host-suffix, elsevier.com, direct
+host-suffix, els-cdn.com, direct
+host-suffix, cell.com, direct
+host-suffix, scopus.com, direct
+host-suffix, engineeringvillage.com, direct
+
+# Clarivate · Web of Science、CSCD、DII、JCR、InCites、ESI、EndNote
+host-suffix, webofscience.com, direct
+host-suffix, webofknowledge.com, direct
+host-suffix, isiknowledge.com, direct
+host-suffix, researcherid.com, direct
+host-suffix, clarivate.com, direct
+host-suffix, endnote.com, direct
+host-suffix, myendnoteweb.com, direct
+
+# ProQuest · PQDT、AESC、PBSC、Ebook Central、ASFA、AGRICOLA、Ulrichsweb
+host-suffix, proquest.com, direct
+host, proquest.umi.com, direct
+host-suffix, ulrichsweb.com, direct
+
+# Ovid、CAB Abstracts、CABI 电子书及全文库、Compendium、FSTA、Dimensions、JSTOR
+host-suffix, ovid.com, direct
+host-suffix, cabidigitallibrary.org, direct
+host-suffix, dimensions.ai, direct
+host-suffix, jstor.org, direct
+
+# Springer Nature · 期刊、SpringerProtocols 实验方法、电子书、Nature、BioMed Central
+host-suffix, springer.com, direct
+host-suffix, springerlink.com, direct
+host-suffix, springernature.com, direct
+host-suffix, springerprotocols.com, direct
+host-suffix, nature.com, direct
+host-suffix, biomedcentral.com, direct
+
+# Wiley、美国生态学会（ESA）、Taylor & Francis、SAGE、英国皇家医学会（RSM）
+host-suffix, wiley.com, direct
+host-suffix, esajournals.org, direct
+host-suffix, tandfonline.com, direct
+host-suffix, taylorfrancis.com, direct
+host-suffix, taylorandfrancis.com, direct
+host-suffix, sagepub.com, direct
+host-suffix, rsmjournals.com, direct
+
+# Oxford Academic、Cambridge Core、Silverchair 全文与身份认证
+host-suffix, academic.oup.com, direct
+host, global.oup.com, direct
+host-suffix, oxfordjournals.org, direct
+host, oup.silverchair-cdn.com, direct
+host, watermark.silverchair.com, direct
+host, oup-idp.sams-sigma.com, direct
+host, oup2-idp.sams-sigma.com, direct
+host, oup3-idp.sams-sigma.com, direct
+host, www.cambridge.org, direct
+host, journals.cambridge.org, direct
+host, ebooks.cambridge.org, direct
+host, core-features.cambridge.org, direct
+
+# Science、PNAS、Annual Reviews、Emerald、IGI Global、Liebert、CSIRO、IngentaConnect
+host-suffix, science.org, direct
+host-suffix, sciencemag.org, direct
+host-suffix, pnas.org, direct
+host-suffix, annualreviews.org, direct
+host-suffix, emerald.com, direct
+host-suffix, igi-global.com, direct
+host-suffix, liebertpub.com, direct
+host-suffix, publish.csiro.au, direct
+host-suffix, ingentaconnect.com, direct
+
+# ASME、ASCE、INFORMS、IOP、美国化学会、英国皇家化学会
+host, asmedigitalcollection.asme.org, direct
+host-suffix, ascelibrary.org, direct
+host, pubsonline.informs.org, direct
+host, iopscience.iop.org, direct
+host, pubs.acs.org, direct
+host, pubs.rsc.org, direct
+
+# 农业、园艺、动物科学、植物病理、气象与林业
+host-suffix, ishs.org, direct
+host-suffix, actahort.org, direct
+host-suffix, ashs.org, direct
+host-suffix, sciencesocieties.org, direct
+host, jas.fass.org, direct
+host-suffix, apsnet.org, direct
+host-suffix, ametsoc.org, direct
+host, pubs.aic.ca, direct
+host, pubs.cif-ifc.org, direct
+host-suffix, cdnsciencepub.com, direct
+host-suffix, arabidopsis.org, direct
+host-suffix, amjbot.org, direct
+
+# BioOne、COB、GSA、JoVE、微生物学会、Portland Press、洛克菲勒大学出版社
+host-suffix, bioone.org, direct
+host-suffix, biologists.com, direct
+host-suffix, genetics.org, direct
+host-suffix, jove.com, direct
+host-suffix, microbiologyresearch.org, direct
+host-suffix, portlandpress.com, direct
+host-suffix, rupress.org, direct
+
+# 热带医学、ASM、ASBMB、生理学会、BMJ、Dove Press
+host-suffix, ajtmh.org, direct
+host, journals.asm.org, direct
+host-suffix, asbmb.org, direct
+host-suffix, jbc.org, direct
+host-suffix, jlr.org, direct
+host-suffix, mcponline.org, direct
+host, journals.physiology.org, direct
+host-suffix, bmj.com, direct
+host-suffix, dovepress.com, direct
+
+# 开放获取期刊与电子书、HighWire、GREENPILOT / LIVIVO
+# PLOS 期刊入口为 https://journals.plos.org/ ，馆方目录第 56 项的域名有拼写错误。
+host-suffix, plos.org, direct
+host-suffix, scielo.org, direct
+host-suffix, jstage.jst.go.jp, direct
+host-suffix, doaj.org, direct
+host-suffix, doabooks.org, direct
+host, library.oapen.org, direct
+host-suffix, benthamopen.com, direct
+host-suffix, academicjournals.org, direct
+host, highwire.stanford.edu, direct
+host-suffix, highwirepress.com, direct
+host, www.greenpilot.de, direct
+host-suffix, livivo.de, direct
+
+# 世界银行、IMF、OECD、Britannica Academic
+host, www.worldbank.org, direct
+host, elibrary.worldbank.org, direct
+host, openknowledge.worldbank.org, direct
+host, data.worldbank.org, direct
+host, databank.worldbank.org, direct
+host-suffix, elibrary.imf.org, direct
+host-suffix, oecd-ilibrary.org, direct
+host, www.oecd.org, direct
+host, data-explorer.oecd.org, direct
+host, academic.eb.com, direct
+
+# 欧睿 Passport、S&P Global 农业市场数据（种子、政策、商品、作物、动物健康、农化）
+host-suffix, euromonitor.com, direct
+host-suffix, agribusiness.ihsmarkit.com, direct
+host-suffix, connect.ihsmarkit.com, direct
+host-suffix, connect.spglobal.com, direct
