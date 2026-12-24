@@ -1,5 +1,29 @@
 # 国外网站
 # Global list 仍然处于持续更新中
+# Steam 商店、社区、登录及 API
+host-suffix,steampowered.com,OutSide
+host-suffix,steamcommunity.com,OutSide
+host-suffix,steamstatic.com,OutSide
+host-suffix,steamgames.com,OutSide
+host-suffix,steam-api.com,OutSide
+host-suffix,steam-chat.com,OutSide
+host-suffix,steamconnecttest.com,OutSide
+host-suffix,steamdeck.com,OutSide
+host-suffix,steamos.cloud,OutSide
+host-suffix,steam.tv,OutSide
+host-suffix,s.team,OutSide
+host-suffix,valve.net,OutSide
+host-suffix,valvesoftware.com,OutSide
+# Steam 图片、视频及社区资源
+host,steambroadcast.akamaized.net,OutSide
+host,steammobile.akamaized.net,OutSide
+host,steamcdn-a.akamaihd.net,OutSide
+host,steamcommunity-a.akamaihd.net,OutSide
+host,steamstore-a.akamaihd.net,OutSide
+host,steamusercontent-a.akamaihd.net,OutSide
+host,steamuserimages-a.akamaihd.net,OutSide
+host,steamvideo-a.akamaihd.net,OutSide
+
 host-suffix,tnaflix.com,OutSide
 host-suffix,9to5mac.com,OutSide
 host-suffix,abpchina.org,OutSide
