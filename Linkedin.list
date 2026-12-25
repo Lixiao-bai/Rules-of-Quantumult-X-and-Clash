@@ -12,9 +12,6 @@ host-suffix, linkedin.at, 睁眼看世界
 host, licdn.cn.cdn20.com, 睁眼看世界
 host, www-linkedin-com.l-0005.l-msedge.net, 睁眼看世界
 host, www-linkedin-com.ln-0002.ln-msedge.net, 睁眼看世界
-# 本地使用时复制到 [filter_local]，置于 final 之前。远程订阅可用 force-policy 指定策略。
-host, https://www.netify.ai/resources/applications/linkedin, 睁眼看世界
-host, https://github.com/v2fly/domain-list-community/blob/master/data/linkedin, 睁眼看世界
 
 # 分享短链和跳转
 host-suffix, lnkd.in, 睁眼看世界
