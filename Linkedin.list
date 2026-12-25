@@ -1,0 +1,43 @@
+# LinkedIn
+# 登录、站内验证、API、消息及移动端
+host-suffix, linkedin.com, 睁眼看世界
+host-suffix, linkedinmobileapp.com, 睁眼看世界
+host-suffix, linkedinmobileapps.com, 睁眼看世界
+
+# 图片、视频、脚本及区域入口
+host-suffix, licdn.com, 睁眼看世界
+host-suffix, licdn.cn, 睁眼看世界
+host-suffix, linkedin.cn, 睁眼看世界
+host-suffix, linkedin.at, 睁眼看世界
+host, licdn.cn.cdn20.com, 睁眼看世界
+host, www-linkedin-com.l-0005.l-msedge.net, 睁眼看世界
+host, www-linkedin-com.ln-0002.ln-msedge.net, 睁眼看世界
+# 本地使用时复制到 [filter_local]，置于 final 之前。远程订阅可用 force-policy 指定策略。
+host, https://www.netify.ai/resources/applications/linkedin, 睁眼看世界
+host, https://github.com/v2fly/domain-list-community/blob/master/data/linkedin, 睁眼看世界
+
+# 分享短链和跳转
+host-suffix, lnkd.in, 睁眼看世界
+host-suffix, linkd.in, 睁眼看世界
+host-suffix, linked.in, 睁眼看世界
+
+# LinkedIn 登录页使用的 HUMAN 验证服务
+host, li.protechts.net, 睁眼看世界
+host, collector-pxdojv695v.protechts.net, 睁眼看世界
+
+# LinkedIn 统计服务
+host-suffix, bizographics.com, 睁眼看世界
+host, linkedin.sc.omtrdc.net, 睁眼看世界
+
+# 可选的共享验证服务。仅当连接记录显示对应请求分流异常时，按需取消注释。
+# 同一主机在其他应用中的流量也会受影响。Google reCAPTCHA 沿用 Google 分流。
+# host, client.protechts.net, 睁眼看世界
+# host, tzm.protechts.net, 睁眼看世界
+# host, ri.px-cloud.net, 睁眼看世界
+# host, ift.px-cloud.net, 睁眼看世界
+
+# 可选的 Persona 证件核验服务，供账号恢复时排查使用。
+# https://docs.withpersona.com/security
+# host, inquiry.withpersona.com, 睁眼看世界
+# host, sdk.withpersona.com, 睁眼看世界
+# host, cdn.withpersona.com, 睁眼看世界
