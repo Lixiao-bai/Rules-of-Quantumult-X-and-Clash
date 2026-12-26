@@ -1,5 +1,25 @@
 # 国外网站
 # Global list 仍然处于持续更新中
+# Zotero
+host-suffix, zotero.org, OutSide
+host-suffix, zotero.com, OutSide
+host-suffix, zotero.net, OutSide
+
+# Zotero Storage
+host, zoterofilestorage.s3.amazonaws.com, OutSide
+host, zoterofilestorage.s3.us-east-1.amazonaws.com, OutSide
+
+# Zotero 下载、静态资源及网络检测
+host, zotero-download.s3.amazonaws.com, OutSide
+host, zotero-download.s3.us-east-1.amazonaws.com, OutSide
+host, zotero-static.s3.amazonaws.com, OutSide
+host, zoteroproxycheck.s3.amazonaws.com, OutSide
+
+# ZoteroBib
+host-suffix, zbib.org, OutSide
+host-suffix, zoterobib.org, OutSide
+host-suffix, zoterobib.com, OutSide
+
 # Steam 商店、社区、登录及 API
 host-suffix,steampowered.com,OutSide
 host-suffix,steamcommunity.com,OutSide
